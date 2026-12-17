@@ -1,0 +1,13 @@
+{
+ "planted_set": "SET_00",
+ "planted_effect_correlation": 0.9,
+ "planted_share_of_h2": 0.5,
+ "planted_snps": 611,
+ "N1": 3000,
+ "N2": 3000,
+ "h2": [
+  0.5,
+  0.5
+ ],
+ "seed": 7
+}

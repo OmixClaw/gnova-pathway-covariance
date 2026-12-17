@@ -1,0 +1,17 @@
+{
+  "name": "gnova-pathway-covariance",
+  "cli_alias": "gnova-gs",
+  "description": "Gene-set stratified genetic covariance between two GWAS (GNOVA): one model per set with genic background, shared-block jackknife, total and conditional covariance, rg only when set heritabilities are reliable, circular-shift empirical null with permutation FDR, power (minimum detectable covariance) and leave-one-LD-block-out. LD scores reproduce ldsc/GNOVA; estimates reproduce the official GNOVA code.",
+  "version": "0.1.0",
+  "status": "experimental",
+  "maturity_tier": "local-only",
+  "maturity_evidence": {"has_skill_md": true, "has_script": true, "has_tests": true, "has_demo": true,
+                        "cli_registered": false, "benchmark_validated": false},
+  "has_script": true,
+  "has_tests": true,
+  "has_demo": true,
+  "demo_command": "python skills/gnova-pathway-covariance/gnova_pathway_covariance.py --demo --output /tmp/gpc_demo",
+  "dependencies": ["python>=3.10", "numpy>=1.26", "scipy>=1.11", "pandas>=2.0"],
+  "tags": ["gwas", "genetic-covariance", "gnova", "pathway", "gene-set", "cross-trait"],
+  "license": "GPL-3.0"
+}
